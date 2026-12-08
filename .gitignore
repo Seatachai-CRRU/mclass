@@ -1,0 +1,7 @@
+/config/config.php
+/logs/*.log
+/assets/uploads/*
+!/assets/uploads/.gitkeep
+*.zip
+.idea/
+.vscode/

@@ -1,0 +1,46 @@
+/* ============================================================
+   MClass - Custom styles (Sarabun default)
+   ============================================================ */
+body { background-color: #f5f7fa; min-height: 100vh; }
+
+/* Sidebar */
+.mc-sidebar { position: fixed; top:0; left:0; width:240px; height:100vh; background:#1e293b; color:#e2e8f0; z-index:1030; display:flex; flex-direction:column; overflow-y:auto; transition:transform .25s ease; }
+.mc-sidebar-header { display:flex; align-items:center; padding:16px; border-bottom:1px solid #334155; font-size:1.1rem; }
+.mc-sidebar-header strong { color:#fff; }
+.mc-sidebar-nav { padding:8px 0; flex:1; }
+.mc-nav-link { display:flex; align-items:center; gap:10px; padding:10px 20px; color:#cbd5e1; text-decoration:none; font-size:.95rem; border-left:3px solid transparent; transition:background .15s,color .15s; }
+.mc-nav-link:hover { background:#334155; color:#fff; }
+.mc-nav-link.active { background:#0f172a; color:#fff; border-left-color: var(--mc-primary,#0d6efd); }
+.mc-nav-link i { font-size:1.1rem; }
+.mc-nav-logout { color:#ff8b8b !important; }
+.mc-nav-logout:hover { background: rgba(220,53,69,.25) !important; color:#fff !important; }
+
+/* Topbar */
+.mc-topbar { position:fixed; top:0; left:240px; right:0; height:60px; background:#fff; border-bottom:1px solid #e2e8f0; display:flex; align-items:center; padding:0 20px; gap:16px; z-index:1020; box-shadow:0 1px 2px rgba(0,0,0,.04); }
+.mc-topbar-title { font-weight:600; font-size:1.05rem; color:#1e293b; flex:1; }
+.mc-topbar-right { display:flex; align-items:center; gap:8px; }
+
+/* Main */
+.mc-main { margin-left:240px; padding:80px 24px 24px; min-height:100vh; }
+.mc-main-full { margin-left:0 !important; padding:0; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg,#e0e7ff 0%,#f5f7fa 100%); }
+
+/* Footer */
+.mc-footer { margin-left:240px; background:#fff; border-top:1px solid #e2e8f0; }
+
+/* Login card */
+.mc-login-card { width:100%; max-width:420px; background:#fff; border-radius:12px; padding:32px; box-shadow:0 10px 40px rgba(0,0,0,.08); margin:24px; }
+.mc-login-card h1 { font-size:1.6rem; font-weight:700; margin-bottom:24px; text-align:center; color:#1e293b; }
+.mc-login-card .form-control:focus { border-color: var(--mc-primary,#0d6efd); box-shadow:0 0 0 .2rem rgba(13,110,253,.15); }
+
+/* Captcha */
+.mc-captcha-wrap { display:flex; align-items:center; gap:12px; }
+.mc-captcha-img { height:45px; border:1px solid #ced4da; border-radius:6px; cursor:pointer; background:#f8f9fa; }
+
+/* Responsive */
+@media (max-width: 991.98px) {
+    .mc-sidebar { transform: translateX(-100%); }
+    .mc-sidebar.mc-sidebar-open { transform: translateX(0); box-shadow:4px 0 20px rgba(0,0,0,.2); }
+    .mc-topbar { left:0; }
+    .mc-main { margin-left:0; }
+    .mc-footer { margin-left:0; }
+}

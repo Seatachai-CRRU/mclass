@@ -1,0 +1,14 @@
+{
+  "key": "example_module",
+  "name": "Example Module",
+  "version": "1.0.0",
+  "author": "MClass Team",
+  "description": "ตัวอย่าง module สำหรับเป็น template",
+  "menus": [
+    {
+      "label": "Example Page",
+      "icon": "bi-puzzle",
+      "url": "/admin/example/index.php"
+    }
+  ]
+}

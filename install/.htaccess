@@ -1,0 +1,7 @@
+# Protect install files from public access except entry points
+<FilesMatch "\.(log|bak|sql|md)$">
+    Require all denied
+</FilesMatch>
+<IfModule mod_headers.c>
+    Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>
